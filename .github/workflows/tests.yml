@@ -12,6 +12,6 @@ permissions:
 
 jobs:
   npm:
-    uses: SunrisesIllNeverSee/.github/.github/workflows/npm-check.yml@ci/npm-check
+    uses: SunrisesIllNeverSee/.github/.github/workflows/npm-check.yml@main
     with:
       directories: '["client"]'
